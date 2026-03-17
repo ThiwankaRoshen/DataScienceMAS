@@ -1,0 +1,26 @@
+.venv/
+.env
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+ .pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+.ipynb_checkpoints/
+
+.coverage
+.coverage.*
+htmlcov/
+
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+
+.DS_Store
+Thumbs.db
